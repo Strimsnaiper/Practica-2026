@@ -1,0 +1,6 @@
+Модель,Video accuracy,Frame accuracy,Precision (macro),Recall (macro),F1 (macro),"Время/видео, мс","Размер модели, MB"
+densenet121,1.0,0.996,1.0,1.0,1.0,88.5,27.1
+efficientnet_b0,1.0,0.993,1.0,1.0,1.0,48.4,15.6
+mobilenetv3,1.0,1.0,1.0,1.0,1.0,36.1,5.9
+resnet18,1.0,0.996,1.0,1.0,1.0,53.2,42.7
+vit_tiny,1.0,0.993,1.0,1.0,1.0,36.8,21.1

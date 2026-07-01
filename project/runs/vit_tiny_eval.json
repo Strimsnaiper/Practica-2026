@@ -1,0 +1,55 @@
+{
+  "model": "vit_tiny",
+  "frame_accuracy": 0.9931102362204725,
+  "video_accuracy": 1.0,
+  "precision_macro": 1.0,
+  "recall_macro": 1.0,
+  "f1_macro": 1.0,
+  "time_per_video_sec": 0.0368373994752178,
+  "model_size_mb": 21.13401508331299,
+  "n_test_videos": 127,
+  "classes": [
+    "CricketShot",
+    "PlayingCello",
+    "Punch",
+    "ShavingBeard",
+    "TennisSwing"
+  ],
+  "confusion_matrix": [
+    [
+      26,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      26,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      24,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      25,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      26
+    ]
+  ]
+}

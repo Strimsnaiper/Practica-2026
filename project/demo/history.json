@@ -1,0 +1,254 @@
+[
+  {
+    "timestamp": "2026-07-01T17:50:00",
+    "video": "v_TennisSwing_g01_c01.avi",
+    "predicted_class": "TennisSwing",
+    "confidence": 0.9998125433921814,
+    "top3": {
+      "TennisSwing": 0.9998125433921814,
+      "CricketShot": 0.00018741493113338947,
+      "Punch": 2.6852843504343582e-08
+    },
+    "inference_time_sec": 0.316
+  },
+  {
+    "timestamp": "2026-07-01T17:50:06",
+    "video": "v_TennisSwing_g05_c07.avi",
+    "predicted_class": "TennisSwing",
+    "confidence": 1.0,
+    "top3": {
+      "TennisSwing": 1.0,
+      "ShavingBeard": 7.292275387757232e-18,
+      "PlayingCello": 9.57262518695234e-19
+    },
+    "inference_time_sec": 0.053
+  },
+  {
+    "timestamp": "2026-07-01T17:50:12",
+    "video": "v_TennisSwing_g19_c05.avi",
+    "predicted_class": "TennisSwing",
+    "confidence": 0.9999998807907104,
+    "top3": {
+      "TennisSwing": 0.9999998807907104,
+      "PlayingCello": 1.7702168975120003e-07,
+      "ShavingBeard": 2.7874666130855985e-08
+    },
+    "inference_time_sec": 0.056
+  },
+  {
+    "timestamp": "2026-07-01T17:50:16",
+    "video": "v_TennisSwing_g25_c06.avi",
+    "predicted_class": "TennisSwing",
+    "confidence": 1.0,
+    "top3": {
+      "TennisSwing": 1.0,
+      "PlayingCello": 4.72372200787339e-18,
+      "CricketShot": 6.348170146056935e-21
+    },
+    "inference_time_sec": 0.054
+  },
+  {
+    "timestamp": "2026-07-01T17:50:22",
+    "video": "v_ShavingBeard_g05_c02.avi",
+    "predicted_class": "ShavingBeard",
+    "confidence": 1.0,
+    "top3": {
+      "ShavingBeard": 1.0,
+      "Punch": 1.5693873284261528e-11,
+      "PlayingCello": 3.746838383718136e-15
+    },
+    "inference_time_sec": 0.073
+  },
+  {
+    "timestamp": "2026-07-01T17:50:25",
+    "video": "v_ShavingBeard_g11_c04.avi",
+    "predicted_class": "ShavingBeard",
+    "confidence": 1.0,
+    "top3": {
+      "ShavingBeard": 1.0,
+      "PlayingCello": 1.6209243947074015e-09,
+      "TennisSwing": 3.3101264242628436e-13
+    },
+    "inference_time_sec": 0.062
+  },
+  {
+    "timestamp": "2026-07-01T17:50:29",
+    "video": "v_ShavingBeard_g21_c04.avi",
+    "predicted_class": "ShavingBeard",
+    "confidence": 0.9999999403953552,
+    "top3": {
+      "ShavingBeard": 0.9999999403953552,
+      "Punch": 4.988526924876169e-08,
+      "PlayingCello": 1.2542461291786822e-08
+    },
+    "inference_time_sec": 0.069
+  },
+  {
+    "timestamp": "2026-07-01T17:50:34",
+    "video": "v_Punch_g03_c03.avi",
+    "predicted_class": "Punch",
+    "confidence": 1.0,
+    "top3": {
+      "Punch": 1.0,
+      "PlayingCello": 1.4054633663875771e-21,
+      "ShavingBeard": 5.205124376395229e-22
+    },
+    "inference_time_sec": 0.063
+  },
+  {
+    "timestamp": "2026-07-01T17:50:38",
+    "video": "v_Punch_g16_c02.avi",
+    "predicted_class": "Punch",
+    "confidence": 1.0,
+    "top3": {
+      "Punch": 1.0,
+      "TennisSwing": 3.3352330330524845e-27,
+      "CricketShot": 2.3237677522553517e-27
+    },
+    "inference_time_sec": 0.055
+  },
+  {
+    "timestamp": "2026-07-01T17:50:41",
+    "video": "v_Punch_g25_c06.avi",
+    "predicted_class": "Punch",
+    "confidence": 1.0,
+    "top3": {
+      "Punch": 1.0,
+      "PlayingCello": 2.747580441750212e-19,
+      "CricketShot": 4.1455006600824193e-22
+    },
+    "inference_time_sec": 0.053
+  },
+  {
+    "timestamp": "2026-07-01T17:50:46",
+    "video": "v_PlayingCello_g04_c03.avi",
+    "predicted_class": "PlayingCello",
+    "confidence": 0.9999999403953552,
+    "top3": {
+      "PlayingCello": 0.9999999403953552,
+      "ShavingBeard": 4.864817171323921e-08,
+      "Punch": 6.794809603860585e-09
+    },
+    "inference_time_sec": 0.075
+  },
+  {
+    "timestamp": "2026-07-01T17:50:49",
+    "video": "v_PlayingCello_g14_c02.avi",
+    "predicted_class": "PlayingCello",
+    "confidence": 1.0,
+    "top3": {
+      "PlayingCello": 1.0,
+      "ShavingBeard": 8.887068858598468e-10,
+      "TennisSwing": 1.4917941881797958e-11
+    },
+    "inference_time_sec": 0.073
+  },
+  {
+    "timestamp": "2026-07-01T17:50:52",
+    "video": "v_PlayingCello_g21_c01.avi",
+    "predicted_class": "PlayingCello",
+    "confidence": 1.0,
+    "top3": {
+      "PlayingCello": 1.0,
+      "TennisSwing": 4.609059478749653e-15,
+      "Punch": 1.539156273949998e-16
+    },
+    "inference_time_sec": 0.076
+  },
+  {
+    "timestamp": "2026-07-01T17:50:55",
+    "video": "v_PlayingCello_g20_c07.avi",
+    "predicted_class": "PlayingCello",
+    "confidence": 0.9999998807907104,
+    "top3": {
+      "PlayingCello": 0.9999998807907104,
+      "TennisSwing": 7.933761025924468e-08,
+      "Punch": 2.0145332069176902e-09
+    },
+    "inference_time_sec": 0.074
+  },
+  {
+    "timestamp": "2026-07-01T17:51:00",
+    "video": "v_CricketShot_g03_c07.avi",
+    "predicted_class": "CricketShot",
+    "confidence": 1.0,
+    "top3": {
+      "CricketShot": 1.0,
+      "ShavingBeard": 7.187347196182636e-16,
+      "Punch": 2.485626389349421e-16
+    },
+    "inference_time_sec": 0.081
+  },
+  {
+    "timestamp": "2026-07-01T17:51:02",
+    "video": "v_CricketShot_g14_c05.avi",
+    "predicted_class": "CricketShot",
+    "confidence": 1.0,
+    "top3": {
+      "CricketShot": 1.0,
+      "ShavingBeard": 9.801849436275045e-12,
+      "PlayingCello": 1.599102648511757e-16
+    },
+    "inference_time_sec": 0.073
+  },
+  {
+    "timestamp": "2026-07-01T17:51:05",
+    "video": "v_CricketShot_g20_c05.avi",
+    "predicted_class": "CricketShot",
+    "confidence": 1.0,
+    "top3": {
+      "CricketShot": 1.0,
+      "Punch": 9.973092078940244e-22,
+      "ShavingBeard": 1.3141130211274943e-22
+    },
+    "inference_time_sec": 0.071
+  },
+  {
+    "timestamp": "2026-07-01T17:51:09",
+    "video": "v_CricketShot_g23_c02.avi",
+    "predicted_class": "CricketShot",
+    "confidence": 1.0,
+    "top3": {
+      "CricketShot": 1.0,
+      "ShavingBeard": 1.570434151373489e-14,
+      "PlayingCello": 1.497914504445982e-16
+    },
+    "inference_time_sec": 0.067
+  },
+  {
+    "timestamp": "2026-07-01T17:51:13",
+    "video": "v_CricketShot_g25_c07.avi",
+    "predicted_class": "CricketShot",
+    "confidence": 1.0,
+    "top3": {
+      "CricketShot": 1.0,
+      "Punch": 2.361384713943308e-24,
+      "PlayingCello": 1.430403268987164e-25
+    },
+    "inference_time_sec": 0.057
+  },
+  {
+    "timestamp": "2026-07-01T17:51:17",
+    "video": "v_CricketShot_g20_c07.avi",
+    "predicted_class": "CricketShot",
+    "confidence": 1.0,
+    "top3": {
+      "CricketShot": 1.0,
+      "PlayingCello": 3.1229329200723724e-16,
+      "Punch": 2.4887318569795165e-17
+    },
+    "inference_time_sec": 0.056
+  },
+  {
+    "timestamp": "2026-07-01T17:51:20",
+    "video": "v_CricketShot_g03_c01.avi",
+    "predicted_class": "CricketShot",
+    "confidence": 1.0,
+    "top3": {
+      "CricketShot": 1.0,
+      "Punch": 9.233576038237276e-16,
+      "ShavingBeard": 5.00679904572596e-16
+    },
+    "inference_time_sec": 0.067
+  }
+]

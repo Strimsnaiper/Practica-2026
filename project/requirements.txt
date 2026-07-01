@@ -1,0 +1,12 @@
+torch>=2.0
+torchvision>=0.15
+timm>=0.9
+opencv-python-headless
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+tqdm
+gradio
+kaggle
